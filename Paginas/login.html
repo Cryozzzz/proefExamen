@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SetPoint</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-[#0b2147]">
+
+    <!-- Header -->
+    <header>
+        <div class="bg-[#0b2147] text-white text-center py-2 text-xs tracking-widest">
+            FREE SHIPPING ON ORDERS OVER $75
+        </div>
+
+        <nav class="flex items-center justify-between px-6 md:px-12 py-5 border-b border-gray-200">
+            <a href="index.html">
+                <img src="../Fotos/Volleyball_Webshop_Logo.png" alt="SetPoint logo" class="h-12">
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                <a href="index.html" class="hover:text-[#1557ff]">HOME</a>
+                <a href="collection.html" class="hover:text-[#1557ff]">PRODUCTS</a>
+                <a href="contact.html" class="hover:text-[#1557ff]">CONTACT</a>
+                <a href="login.html" class="hover:text-[#1557ff]">LOGIN</a>
+            </div>
+
+            <a href="checkout.html">
+                <img src="../Fotos/Winkelmand.png" alt="Shopping cart" class="h-7 w-7">
+            </a>
+        </nav>
+    </header>
+
+    <!-- Login section -->
+    <main class="px-6 py-12 md:px-12 md:py-20">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 overflow-hidden">
+
+            <!-- Login form -->
+            <section class="bg-[#f1f4fa] p-8 md:p-14">
+                <p class="text-[#1557ff] text-sm font-bold tracking-widest mb-4">
+                    MEMBER LOGIN
+                </p>
+
+                <h1 class="text-4xl md:text-5xl font-black mb-5">
+                    WELCOME BACK
+                </h1>
+
+                <p class="text-gray-600 mb-10 leading-relaxed">
+                    Sign in to view your orders and save your favorite gear.
+                </p>
+
+                <form action="" method="post" class="space-y-6">
+
+                    <div>
+                        <label for="email" class="block text-sm font-semibold mb-2">
+                            EMAIL ADDRESS
+                        </label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                            class="w-full p-4 border border-gray-300 bg-white focus:outline-none focus:border-[#1557ff]"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="password" class="block text-sm font-semibold mb-2">
+                            PASSWORD
+                        </label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                            class="w-full p-4 border border-gray-300 bg-white focus:outline-none focus:border-[#1557ff]"
+                        >
+                    </div>
+
+                    <div class="flex items-center justify-between text-sm">
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox" name="remember" class="accent-[#1557ff]">
+                            Remember me
+                        </label>
+
+                        <a href="#" class="text-[#1557ff] font-semibold hover:underline">
+                            Forgot password?
+                        </a>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="w-full bg-[#1557ff] text-white py-4 font-bold tracking-widest hover:bg-[#0b2147] transition"
+                    >
+                        SIGN IN
+                    </button>
+
+                </form>
+
+                <p class="text-sm text-gray-600 mt-8 text-center">
+                    Don't have an account?
+                    <a href="signup.html" class="text-[#1557ff] font-bold hover:underline">
+                        Sign up
+                    </a>
+                </p>
+            </section>
+
+            <!-- Promotional section -->
+            <section class="bg-[#0b2147] text-white flex flex-col items-center justify-center text-center p-8 md:p-14 min-h-[400px]">
+                <div class="border border-white/30 p-10 w-full">
+                    <p class="text-[#1557ff] font-bold tracking-[0.3em] mb-5">
+                        SETPOINT
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-black leading-tight mb-5">
+                        EVERYTHING YOU NEED FOR VOLLEYBALL
+                    </h2>
+
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Find your gear. Improve your game. Be part of the team.
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0b2147] text-white px-6 md:px-12 py-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-10">
+
+            <div>
+                <img src="../Fotos/Volleyball_Webshop_Logo.png" alt="SetPoint logo" class="h-12 mb-4">
+                <p class="text-gray-300 text-sm">
+                    © 2026 SetPoint. All rights reserved.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4 tracking-widest">SHOP</h3>
+                <a href="collection.html" class="block text-gray-300 text-sm mb-2 hover:text-white">Products</a>
+                <a href="checkout.html" class="block text-gray-300 text-sm hover:text-white">Shopping cart</a>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4 tracking-widest">ACCOUNT</h3>
+                <a href="login.html" class="block text-gray-300 text-sm mb-2 hover:text-white">Login</a>
+                <a href="signup.html" class="block text-gray-300 text-sm hover:text-white">Sign up</a>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4 tracking-widest">CONTACT</h3>
+                <a href="contact.html" class="text-gray-300 text-sm hover:text-white">Contact us</a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

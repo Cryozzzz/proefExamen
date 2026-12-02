@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | SetPoint</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white text-[#0b2147] font-sans">
+
+    <!-- HEADER -->
+    <header>
+        <section class="bg-[#0b2147] text-white text-center py-2 text-[10px] tracking-widest">
+            <p>FREE SHIPPING ON ORDERS OVER $75</p>
+        </section>
+
+        <section class="flex flex-col md:flex-row items-center justify-between px-6 md:px-12 py-4 gap-4 border-b border-gray-100">
+
+            <a href="index.html" class="flex items-center gap-2">
+                <img class="w-10 h-10 object-contain" src="../Fotos/Volleyball_Webshop_Logo.png" alt="SetPoint logo">
+                <span class="font-bold tracking-tight text-lg">
+                    SET<span class="text-[#1557ff]">POINT</span>
+                </span>
+            </a>
+
+            <nav class="flex items-center gap-6 text-xs font-medium uppercase tracking-wide">
+                <a href="index.html" class="hover:text-[#1557ff]">Home</a>
+                <a href="collection.html" class="hover:text-[#1557ff]">Collection</a>
+                <a href="contact.html" class="text-[#1557ff]">Contact</a>
+                <a href="login.html" class="hover:text-[#1557ff]">Login</a>
+                <a href="checkout.html" class="hover:opacity-70">
+                    <img class="w-7 h-7 object-contain" src="../Fotos/Winkelmand.png" alt="Shopping cart">
+                </a>
+            </nav>
+
+        </section>
+    </header>
+
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="bg-[#f1f4fa] px-8 md:px-16 py-16 md:py-20">
+
+            <p class="text-[10px] tracking-[0.2em] font-semibold mb-8 flex items-center gap-3">
+                <span class="inline-block bg-[#1557ff] h-[2px] w-8"></span>
+                CONTACT US
+            </p>
+
+            <h1 class="text-6xl md:text-7xl font-black leading-[0.85] tracking-tight">
+                LET'S<br>
+                <span class="text-[#1557ff] italic">TALK.</span>
+            </h1>
+
+            <p class="text-gray-500 text-sm mt-7 max-w-md">
+                Have a question about an order or a product? Send us a message.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT FORM AND DETAILS -->
+        <section class="px-6 md:px-16 py-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+            <!-- CONTACT FORM -->
+            <div class="lg:col-span-2">
+
+                <h2 class="text-2xl font-black mb-8">SEND US A MESSAGE</h2>
+
+                <form class="flex flex-col gap-6">
+
+                    <label class="flex flex-col gap-2 text-xs font-bold tracking-wider">
+                        NAME
+                        <input required placeholder="Your name" type="text"
+                            class="border border-gray-300 px-4 py-4 text-sm font-normal tracking-normal outline-none focus:border-[#1557ff]">
+                    </label>
+
+                    <label class="flex flex-col gap-2 text-xs font-bold tracking-wider">
+                        EMAIL
+                        <input required placeholder="you@example.com" type="email"
+                            class="border border-gray-300 px-4 py-4 text-sm font-normal tracking-normal outline-none focus:border-[#1557ff]">
+                    </label>
+
+                    <label class="flex flex-col gap-2 text-xs font-bold tracking-wider">
+                        SUBJECT
+                        <select name="subject"
+                            class="border border-gray-300 px-4 py-4 text-sm font-normal tracking-normal outline-none focus:border-[#1557ff] bg-white">
+                            <option value="" disabled selected>Choose a subject</option>
+                            <option>Order question</option>
+                            <option>Product question</option>
+                            <option>Something else</option>
+                        </select>
+                    </label>
+
+                    <label class="flex flex-col gap-2 text-xs font-bold tracking-wider">
+                        MESSAGE
+                        <textarea required placeholder="How can we help?" rows="5"
+                            class="border border-gray-300 px-4 py-4 text-sm font-normal tracking-normal outline-none focus:border-[#1557ff] resize-y"></textarea>
+                    </label>
+
+                    <button type="submit"
+                        class="bg-[#1557ff] text-white px-8 py-4 text-xs font-bold tracking-wider w-fit hover:bg-[#0b2147] transition">
+                        SEND MESSAGE →
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- CONTACT DETAILS -->
+            <aside class="bg-[#0b2147] text-white p-8 md:p-10 h-fit">
+
+                <h2 class="text-xl font-black mb-10">CONTACT DETAILS</h2>
+
+                <div class="border-b border-white/20 pb-6 mb-6">
+                    <span class="text-[#1557ff] text-[10px] font-bold tracking-widest">
+                        EMAIL
+                    </span>
+                    <p class="text-sm mt-3">
+                        offsmp1234@gmail.com
+                    </p>
+                </div>
+
+                <div class="border-b border-white/20 pb-6 mb-6">
+                    <span class="text-[#1557ff] text-[10px] font-bold tracking-widest">
+                        HOURS
+                    </span>
+                    <p class="text-sm mt-3 leading-relaxed">
+                        Monday - Friday<br>
+                        9:00 AM - 5:00 PM
+                    </p>
+                </div>
+
+                <div>
+                    <span class="text-[#1557ff] text-[10px] font-bold tracking-widest">
+                        RESPONSE TIME
+                    </span>
+                    <p class="text-sm mt-3">
+                        Within 1-2 work days
+                    </p>
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0b2147] text-white px-8 md:px-16 py-12">
+
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+
+            <a href="index.html" class="flex items-center gap-2">
+                <img class="w-10 h-10 object-contain" src="../Fotos/Volleyball_Webshop_Logo.png" alt="SetPoint logo">
+                <span class="font-bold tracking-tight text-lg">
+                    SET<span class="text-[#1557ff]">POINT</span>
+                </span>
+            </a>
+
+            <div class="flex gap-8 text-xs font-semibold tracking-wider">
+                <a href="collection.html" class="hover:text-[#1557ff]">SHOP</a>
+                <a href="login.html" class="hover:text-[#1557ff]">LOGIN</a>
+                <a href="contact.html" class="hover:text-[#1557ff]">CONTACT</a>
+            </div>
+
+            <p class="text-gray-400 text-xs">
+                © SETPOINT. ALL RIGHTS RESERVED.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
